@@ -1,0 +1,28 @@
+appId: com.vncart.businessmanager
+productName: VN Cart
+copyright: Copyright © 2026 VN Cart
+directories:
+  output: dist-electron
+  buildResources: build
+files:
+  - dist/**/*
+  - electron/main.cjs
+  - electron/preload.cjs
+  - electron/backend-bundle.cjs
+  - src/assets/**/*
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  icon: build/icon.png
+  artifactName: VN-Cart-Setup-${version}-win-x64.exe
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: VN Cart
+  installerIcon: build/icon.png
+  uninstallerIcon: build/icon.png

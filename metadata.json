@@ -1,0 +1,6 @@
+{
+  "name": "VN Cart — Smart Business Manager Pro",
+  "description": "Offline-first Windows desktop business management software for inventory, customer devices, billing, credit payments, and receipt printing.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
